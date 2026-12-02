@@ -63,9 +63,9 @@ Orden: del más grave al menos grave.
 - **Corrección:** Anterior, Pausar/Continuar, Siguiente y Detener, fijos abajo mientras se lee.
 - **Verificación:** `lectura-en-voz-alta.mjs` (con una voz simulada). **Riesgo:** medio.
 
-### A-11 · Media · Dictado sin aviso de privacidad
-- **Problema:** en algunos navegadores el audio de «Buscar hablando» se envía a un servicio externo y no se avisaba.
-- **Corrección:** aviso visible en el archivo y apartado «Privacidad» en «Acerca». **Verificación:** `semantica.mjs`. **Riesgo:** bajo.
+### A-11 · Media · Dictado por voz (retirado en la presentación offline)
+- **Problema:** la API de reconocimiento de voz del navegador puede enviar el audio a un servicio externo.
+- **Decisión para la exposición sin conexión:** se retiraron el botón, el permiso de micrófono y la llamada a `SpeechRecognition`. La búsqueda se realiza únicamente escribiendo y filtrando los datos ya cargados en el dispositivo. No se solicita ni transmite audio.
 
 ### A-12 · Baja · Letras pedidas a Google Fonts
 - **Corrección:** letras propias (licencia SIL OFL, en `fonts/`). **Verificación:** `fuentes-propias.mjs`, cero pedidos externos. **Riesgo:** bajo.
@@ -122,7 +122,7 @@ Cada celda se comprobó en Chromium real: ✓ cumple, — no aplica.
 | Página | Estructura | Reflujo 320 px | Contraste | Teclado y foco | Objetivos ≥ 24 px | Nombres | Lectura en voz alta |
 |---|---|---|---|---|---|---|---|
 | Inicio | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Archivo (búsqueda y dictado) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Archivo (búsqueda local por texto) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Ficha de foto (visor y Antes/Ahora) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Documentos y ficha | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Historia (lectura fácil) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -141,7 +141,7 @@ Cada celda se comprobó en Chromium real: ✓ cumple, — no aplica.
 | Baja visión | Cinco tamaños de texto, seis fondos, alto contraste, sin colores, letra legible, espaciado, regla de lectura, zoom de imágenes, reflujo a 320 px | Verificado en navegador real |
 | Daltonismo y sensibilidad a la luz | Nada depende solo del color; fondo oscuro y fondos suaves | Verificado (contraste) |
 | Sordera e hipoacusia | Sin audio obligatorio; lectura fácil y glosario; soporte listo para videos en LSA con subtítulos | **Preparado, pero todavía no hay videos en lengua de señas** |
-| Movilidad reducida | Todo con teclado, objetivos de 44 px, botones grandes opcionales, barra inferior para una mano, alternativa al arrastre, búsqueda por voz | Verificado. **Falta probar con control por voz y pulsadores.** |
+| Movilidad reducida | Todo con teclado, objetivos de 44 px, botones grandes opcionales, barra inferior para una mano y alternativa al arrastre | Verificado. **Falta probar con control por voz y pulsadores.** |
 | Discapacidad cognitiva, dislexia, TDAH, baja alfabetización | Lectura fácil, glosario, resumen, íconos en el menú, ayuda paso a paso, regla y lectura resaltada | Implementado. **Falta probar con personas.** |
 | Temblores y toques accidentales | Botones grandes, sin acciones destructivas ni límites de tiempo | Implementado |
 | Movimiento y epilepsia | Sin animaciones ni destellos; sin desplazamiento automático si se pide menos movimiento | Verificado |
@@ -163,7 +163,7 @@ Cada celda se comprobó en Chromium real: ✓ cumple, — no aplica.
 | Documentos manuscritos sin transcripción | Una persona ciega solo accede a una descripción, no al contenido | Quien conozca esa letra, con revisión de quien administra el archivo |
 | Todavía no hay videos en lengua de señas argentina | Personas sordas cuya primera lengua es la LSA pueden tener dificultad con textos largos | Quien coordine la producción, con intérpretes de LSA (ver `docs/LENGUA-DE-SENAS.md`) |
 | Solo probado en Chromium | Safari y Firefox pueden comportarse distinto | Quien desarrolla |
-| Voz y dictado dependen del navegador | En algunos dispositivos no hay voz en español | Quien desarrolla (ya avisa al usuario) |
+| La lectura hablada depende de una voz local del sistema | En algunos dispositivos no hay voz española instalada | Quien presenta: comprobar antes si el equipo ofrece una voz local |
 | Fotos actuales del comparador | Parecen capturas de Street View | Quien administra el archivo |
 
 ## 8. Cómo mantener la accesibilidad al agregar contenido
@@ -182,12 +182,12 @@ Cada celda se comprobó en Chromium real: ✓ cumple, — no aplica.
 - [ ] Usar el sitio solo con teclado, sin mouse.
 - [ ] Texto «Gigante» y zoom del navegador al 400 %.
 - [ ] Alto contraste y «Máxima visibilidad» en un celular real.
-- [ ] «Escuchar esta página» y «Buscar hablando» en el navegador del celular (Chrome o Safari).
+- [ ] «Escuchar esta página» con una voz española instalada localmente en el navegador del dispositivo.
 - [ ] Que una persona mayor, sin ayuda, encuentre una foto y su descripción.
 
 ## 10. Resultados de las pruebas (salida real de la última corrida)
 
-Comandos: en la carpeta del sitio, `python3 -m http.server 8123`; en `pruebas/`, `node <prueba>.mjs`.
+Comandos de las pruebas automatizadas: desde la carpeta del proyecto, `node pruebas/<prueba>.mjs`. El servidor local descrito en etapas anteriores era opcional para pruebas; la presentación offline actual se abre directamente desde `index.html`.
 
 ```
 reflujo.mjs                       Total: 0 fallos en 65 comprobaciones
@@ -207,3 +207,12 @@ peso-y-conexion.mjs               /archivo 538 KB (antes 1625 KB) · inicio 835 
 ```
 
 Las cifras de peso se midieron sin caché y sin compresión; en GitHub Pages los archivos de texto se sirven comprimidos.
+
+
+## 4. Presentación offline (Etapa 33)
+
+La versión para exposición se abre directamente desde `index.html` (`file://`) y no requiere conexión, servidor, CDN ni servicios externos. Fotografías, tipografías, CSS, JavaScript y datos se distribuyen en la misma carpeta. Una política CSP declara `connect-src 'none'`, limita scripts, estilos, imágenes y fuentes al propio paquete, y bloquea marcos, objetos y workers remotos.
+
+El reconocimiento de voz por micrófono se retiró para evitar servicios de transcripción en línea. La síntesis de voz solo acepta voces `localService === true` en español; si no hay una voz instalada localmente, la web muestra un aviso y conserva el texto sin cambios.
+
+La búsqueda de fotografías se hace en memoria sobre `FOTOS`, sin `fetch`, XHR ni solicitudes de red. El almacenamiento de ajustes es local y queda protegido por `try/catch` para navegadores que restrinjan `localStorage` en direcciones `file://`. La carpeta contiene lanzadores para Windows, macOS y Linux.
