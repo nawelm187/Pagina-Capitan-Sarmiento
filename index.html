@@ -1,183 +1,43 @@
 <!DOCTYPE html>
-<html lang="es-AR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Memoria de Capitán Sarmiento · Archivo fotográfico y documental</title>
-  <meta name="description" content="Archivo de fotografías y documentos históricos de Capitán Sarmiento, provincia de Buenos Aires. Proyecto de memoria local.">
-  <meta property="og:title" content="Memoria de Capitán Sarmiento">
-  <meta property="og:description" content="Fotografías y documentos para conservar y consultar la historia de Capitán Sarmiento.">
-  <meta property="og:type" content="website">
-  <meta name="theme-color" content="#171512">
-  <link rel="icon" type="image/x-icon" href="img/favicon-capitan-sarmiento.ico">
-  <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-capitan-sarmiento.png">
-  <link rel="apple-touch-icon" href="img/logo-capitan-sarmiento.png">
-  <link rel="stylesheet" href="css/estilos.css">
-</head>
-<body>
-  <a class="skip" href="#main">Saltar al contenido</a>
-
-  <header class="site">
-    <div class="wrap bar">
-      <a class="brand" href="#/" aria-label="Memoria de Capitán Sarmiento: volver al inicio">
-        <img src="img/logo-capitan-sarmiento.png" alt="Escudo de la Municipalidad de Capitán Sarmiento">
-        <span class="brand-text"><small>Archivo de memoria local</small><span class="brand-name">Memoria de Capitán Sarmiento</span></span>
-      </a>
-      <div class="acciones">
-        <a class="btn sm ghost" href="#/ayuda">Ayuda</a>
-        <button type="button" class="btn sm ghost" id="abrir-acc" aria-haspopup="dialog">
-          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2.2" fill="currentColor"/><path d="M5 8.5h14M12 8.5v5.5M12 14l-3.5 6M12 14l3.5 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
-          Accesibilidad
-        </button>
-        <button type="button" class="btn sm ghost menu" id="menu" aria-expanded="false" aria-controls="nav">
-          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="2" fill="none"/></svg>
-          Menú
-        </button>
-      </div>
-      <nav id="nav" aria-label="Principal">
-        <ul>
-          <li><a href="#/"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>Inicio</a></li>
-          <li><a href="#/archivo"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 16l5-5 4 4 3-3 6 6"/></svg>Archivo</a></li>
-          <li><a href="#/documentos"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6"/></svg>Documentos</a></li>
-          <li><a href="#/historia"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h13a2 2 0 012 2v14H6a2 2 0 01-2-2zM4 18a2 2 0 012-2h13"/></svg>Historia</a></li>
-          <li><a href="#/linea-de-tiempo"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M12 7h6M12 12H6M12 17h6"/></svg>Línea de tiempo</a></li>
-          <li><a href="#/colecciones"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Colecciones</a></li>
-          <li><a href="#/acerca"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg>Acerca</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main" tabindex="-1">
-    <div class="wrap">
-      <noscript><p class="empty">Este archivo necesita JavaScript para mostrar las fotografías y los documentos. Activalo en tu navegador para consultarlo.</p></noscript>
-    </div>
-  </main>
-
-  <footer class="site">
-    <div class="wrap">
-      <div>
-        <p>Archivo de memoria local de Capitán Sarmiento, provincia de Buenos Aires.</p>
-        <p>Este sitio no usa cuentas, cookies ni analítica.</p>
-        <p><button type="button" class="btn sm ghost" id="subir"><span aria-hidden="true">↑</span> Volver arriba</button></p>
-      </div>
-      <ul aria-label="Secundaria">
-        <li><a href="#/archivo">Archivo fotográfico</a></li>
-        <li><a href="#/documentos">Documentos</a></li>
-        <li><a href="#/historia">Historia</a></li>
-        <li><a href="#/linea-de-tiempo">Línea de tiempo</a></li>
-        <li><a href="#/ayuda">Cómo usar el sitio</a></li>
-        <li><a href="#/glosario">Palabras difíciles</a></li>
-        <li><a href="#/acerca">Acerca del archivo</a></li>
-      </ul>
-    </div>
-  </footer>
-
-  <!-- Accesos rápidos fijos abajo (se activan en «Accesibilidad», para usar con una mano) -->
-  <nav class="barra-inferior" id="barra-inferior" aria-label="Accesos rápidos" hidden>
-    <button type="button" class="btn sm ghost" id="inf-volver"><span aria-hidden="true">←</span> Volver</button>
-    <a class="btn sm ghost" href="#/">Inicio</a>
-    <button type="button" class="btn sm ghost" id="inf-escuchar" data-escuchar data-corto>Escuchar</button>
-    <button type="button" class="btn sm ghost" id="inf-acc" aria-haspopup="dialog">Accesibilidad</button>
-  </nav>
-
-  <!-- Visor de imágenes: ampliar, hacer zoom y, si hay foto actual, comparar -->
-  <dialog id="lb" aria-labelledby="lbt">
-    <div class="dh">
-      <h2 id="lbt"></h2>
-      <button type="button" class="btn sm ghost" data-zoom="-1"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="2"/></svg>Alejar</button>
-      <button type="button" class="btn sm ghost" data-zoom="1"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M9 3v12" stroke="currentColor" stroke-width="2"/></svg>Acercar</button>
-      <button type="button" class="btn sm" id="lbc"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2"/></svg>Cerrar</button>
-    </div>
-    <div class="ds" tabindex="0" aria-label="Imagen completa ajustada a la pantalla"><div id="lbw"></div></div>
-    <div class="dbar" id="lbb" hidden>
-      <b>Antes</b>
-      <input type="range" min="0" max="100" value="0" id="rng" aria-label="Deslizar entre la imagen antigua y la actual" aria-valuetext="0 % de la foto actual visible">
-      <b>Ahora</b>
-      <div class="botones">
-        <button type="button" class="btn sm ghost" data-divisor="0">Ver foto antigua</button>
-        <button type="button" class="btn sm ghost" data-divisor="100">Ver foto actual</button>
-      </div>
-      <small id="lbs">Deslizá hacia la derecha para ver la foto actual y hacia la izquierda para volver a la antigua.</small>
-    </div>
-  </dialog>
-
-  <!-- Panel de accesibilidad: tamaño del texto, colores y lectura -->
-  <dialog id="acc" class="panel" aria-labelledby="acct">
-    <div class="dh">
-      <h2 id="acct">Accesibilidad</h2>
-      <button type="button" class="btn sm" id="acc-cerrar">Cerrar</button>
-    </div>
-    <div class="cuerpo">
-      <p class="nota">Los cambios se aplican al instante y se guardan en este dispositivo.</p>
-      <fieldset class="opciones">
-        <legend>Ajustes rápidos</legend>
-        <button type="button" class="btn ghost" id="preset-comoda">Lectura cómoda</button>
-        <p class="nota">Texto grande, letra fácil de leer, más espacio y enlaces resaltados.</p>
-        <button type="button" class="btn ghost" id="preset-maxima">Máxima visibilidad</button>
-        <p class="nota">Texto muy grande, alto contraste, botones grandes y marco grueso en lo seleccionado.</p>
-      </fieldset>
-      <fieldset class="opciones">
-        <legend>Tamaño del texto</legend>
-        <label><input type="radio" name="texto" value="1"> Normal</label>
-        <label><input type="radio" name="texto" value="2"> Grande</label>
-        <label><input type="radio" name="texto" value="3"> Muy grande</label>
-        <label><input type="radio" name="texto" value="4"> Enorme</label>
-        <label><input type="radio" name="texto" value="5"> Gigante</label>
-      </fieldset>
-      <fieldset class="opciones">
-        <legend>Colores</legend>
-        <label><input type="radio" name="tema" value="auto"> Automático, según tu dispositivo</label>
-        <label><input type="radio" name="tema" value="light"> Fondo claro</label>
-        <label><input type="radio" name="tema" value="dark"> Fondo oscuro</label>
-        <label><input type="checkbox" id="acc-contraste"> Alto contraste</label>
-        <label><input type="checkbox" id="acc-grises"> Sin colores (blanco y negro)</label>
-      </fieldset>
-      <fieldset class="opciones">
-        <legend>Color de fondo</legend>
-        <label><input type="radio" name="fondo" value="original"> Original</label>
-        <label><input type="radio" name="fondo" value="blanco"> Blanco</label>
-        <label><input type="radio" name="fondo" value="amarillo"> Amarillo suave</label>
-        <label><input type="radio" name="fondo" value="verde"> Verde suave</label>
-        <label><input type="radio" name="fondo" value="azul"> Azul claro</label>
-        <label><input type="radio" name="fondo" value="gris"> Gris suave</label>
-        <p class="nota">Un color de fondo reemplaza al fondo claro u oscuro. El alto contraste tiene prioridad sobre todos.</p>
-      </fieldset>
-      <fieldset class="opciones">
-        <legend>Lectura</legend>
-        <label><input type="checkbox" id="acc-facil"> Lectura fácil: textos más simples en Historia</label>
-        <label><input type="checkbox" id="acc-fuente"> Letra fácil de leer</label>
-        <label><input type="checkbox" id="acc-negrita"> Texto en negrita</label>
-        <label><input type="checkbox" id="acc-espacio"> Más espacio entre letras y líneas</label>
-        <label><input type="checkbox" id="acc-columna"> Líneas más cortas</label>
-        <label><input type="checkbox" id="acc-enlaces"> Resaltar enlaces y títulos</label>
-        <label><input type="checkbox" id="acc-regla"> Regla de lectura que sigue el dedo o el mouse</label>
-        <label><input type="checkbox" id="acc-sinminiaturas"> Listas solo con texto, sin miniaturas</label>
-      </fieldset>
-      <fieldset class="opciones">
-        <legend>Teclado y toque</legend>
-        <label><input type="checkbox" id="acc-foco"> Marco grueso en lo que está seleccionado</label>
-        <label><input type="checkbox" id="acc-botones"> Botones y enlaces más grandes</label>
-        <label><input type="checkbox" id="acc-cursor"> Cursor del mouse grande</label>
-        <label><input type="checkbox" id="acc-barrainferior"> Botones fijos abajo, para usar con una mano</label>
-      </fieldset>
-      <fieldset class="opciones">
-        <legend>Lectura en voz alta</legend>
-        <label><input type="checkbox" id="acc-sinscroll"> No mover la página mientras se lee, solo resaltar</label>
-        <label><input type="radio" name="velocidad" value="lenta"> Lenta</label>
-        <label><input type="radio" name="velocidad" value="normal"> Normal</label>
-        <label><input type="radio" name="velocidad" value="rapida"> Rápida</label>
-      </fieldset>
-      <button type="button" class="btn ghost" id="acc-reiniciar">Restablecer todo</button>
-    </div>
-  </dialog>
-
-  <div class="regla" id="regla" hidden aria-hidden="true"></div>
-
-  <div class="sr" role="status" aria-live="polite" id="live"></div>
-
-  <script src="js/datos.js"></script>
-  <script src="js/app.js"></script>
-  <script type="module" src="js/locomotora-3d.js"></script>
-</body>
-</html>
+<html lang="es-AR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob:; font-src 'self' file:; media-src 'self' file: blob:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self' file:; form-action 'self' file:; worker-src 'none'">
+<title>Capitán Sarmiento · Un pueblo con dos almas</title>
+<meta name="description" content="Museo digital de Capitán Sarmiento: un viaje por las vías del tiempo, de 1586 a 2011.">
+<link rel="stylesheet" href="css/museo.css"></head>
+<body class="lock gs">
+<a class="skip" href="#viaje">Saltar al recorrido</a>
+<canvas id="polvo" aria-hidden="true"></canvas>
+<div id="hud" aria-live="polite"><span id="hs">Estación</span><b id="hy">1884</b></div>
+<div id="rw" aria-hidden="true"><div><b>2026</b><small>Volvemos al principio</small></div></div>
+<button class="btn" id="mn" aria-expanded="false" aria-controls="top">Menú</button>
+<div id="top"><button class="btn" id="bqb">Buscar</button><button class="btn" id="ltb">Línea del tiempo</button><button class="btn" id="ag">Audioguía</button><button class="btn" id="vzb">Voz</button><button class="btn" id="tz" aria-label="Cambiar el tamaño del texto" title="Tamaño del texto">A+</button><button class="btn lg" data-l="es" aria-pressed="true">ES</button><button class="btn lg" data-l="en" aria-pressed="false">EN</button><button class="btn lg" data-l="it" aria-pressed="false">IT</button><button class="btn" id="ln" aria-pressed="false">Linterna: no</button><button class="btn" id="fx" aria-pressed="false">Efectos: sí</button><button class="btn" id="kb" aria-pressed="false">Kiosco: no</button><a class="btn" href="archivo.html">Archivo completo y accesible</a></div>
+<header id="umbral">
+<svg class="vias" viewBox="0 0 1000 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M492 0 L170 300"/><path d="M508 0 L830 300"/><path class="tr" d="M488 30H512M478 70H522M462 118H538M440 175H560M410 240H590M370 300H630"/></svg>
+<div class="u"><p id="sal" class="sal"></p><small>Museo digital · Provincia de Buenos Aires</small>
+<h1>Capitán Sarmiento</h1>
+<p>Un pueblo que nació junto a una estación de tren, y que desde 1932 alguien describió como «un pueblo con dos almas».</p>
+<div class="ent"><button class="btn" id="e1">Entrar con sonido</button><button class="btn" id="e0">Entrar en silencio</button><button class="btn" id="e3">Recorrido de 3 minutos</button></div><p id="hoy" class="hoy"></p><p id="cum" class="hoy"></p></div>
+</header>
+<main id="viaje" aria-label="Recorrido por la historia"><div id="via" aria-hidden="true"><i><svg viewBox="0 0 22 104"><g fill="#3a3024" stroke="#b79a62" stroke-width="1.2"><rect x="3" y="2" width="16" height="26" rx="3"/><rect x="3" y="33" width="16" height="26" rx="3"/><rect x="2" y="64" width="18" height="38" rx="7"/><circle cx="11" cy="76" r="4.5"/><rect x="6" y="86" width="10" height="10" rx="2"/></g><path d="M11 28v5M11 59v5" stroke="#b79a62"/></svg></i></div><div id="aviso" role="status"></div></main>
+<section id="boleto"><h2>Llevate un boleto</h2><p>Elegí una de las seis ideas para recordar. Se imprime en un boleto que podés guardar.</p>
+<div id="bs" role="group" aria-label="Elegir idea"></div><canvas id="bc" width="1200" height="640" role="img" aria-label="Boleto de memoria"></canvas>
+<p style="margin-top:1.6rem"><button class="btn" id="bd">Guardar mi boleto (PNG)</button></p>
+<h2 style="margin-top:5rem">Una postal para mandar</h2><p>Elegí una fotografía del archivo; se imprime con la idea que elegiste arriba.</p>
+<label class="zl" for="ps">Fotografía <select id="ps"></select></label><br><canvas id="pc" width="1200" height="800" role="img" aria-label="Postal de Capitán Sarmiento"></canvas>
+<p style="margin-top:1.6rem"><button class="btn" id="pd">Guardar mi postal (PNG)</button></p></section>
+<div id="wm" aria-hidden="true">Hecho por Nahuel Mendoza</div>
+<section id="silencio" class="ex"><h2>Sala del silencio</h2><p>Un último momento, sin texto ni movimiento: solo la noche, un tren que pasa a lo lejos y una frase.</p><button class="btn" id="sb">Entrar en el silencio</button></section>
+<div id="ay" role="status" hidden><p>Tip: tocá «Buscar» para ir a un tema o a un año, cambiá el idioma (ES · EN · IT) y probá la «Linterna»: hay 5 tesoros escondidos. En el celular todo está en «Menú».</p><button class="btn" id="ayx">Entendido</button></div>
+<div id="gp" role="status" aria-live="polite" hidden><b></b><p></p></div>
+<dialog id="bq" aria-labelledby="bqt"><button class="btn" id="bqx">Cerrar</button><h3 id="bqt">Buscar o ir a un año</h3><input id="bqi" type="search" placeholder="…" aria-label="Buscar"><ul id="bqr"></ul><label class="zl">Ir a un año <input id="bqy" type="range" min="1586" max="2011" value="1884"> <output id="bqo">1884</output></label><p id="bqp" class="dp"></p><button class="btn" id="bqg">Ir</button></dialog>
+<dialog id="lt" aria-labelledby="ltt"><button class="btn" id="ltx">Cerrar</button><h3 id="ltt">Línea del tiempo</h3><div id="ltw" tabindex="0" role="region" aria-labelledby="ltt"><div id="ltr"></div></div></dialog>
+<dialog id="vzd" aria-labelledby="vzt"><button class="btn" id="vzx">Cerrar</button><h3 id="vzt">Voz de lectura</h3><p>Elegí la voz que te suene más natural. Las que dicen «Natural», «Online» o «Google» suelen sonar mejor (pueden necesitar internet). La marcada con ★ es la que el museo eligió.</p><label class="zl" for="vzs">Voz <select id="vzs" name="voz"></select></label><label class="zl" for="vzr">Velocidad <input id="vzr" name="velocidad" type="range" min="0.7" max="1.2" step="0.05" value="0.95"> <output id="vzo">0,95</output></label><p><button class="btn" id="vzp">Probar voz</button></p></dialog>
+<dialog id="cr" aria-labelledby="crt"><button class="btn" id="cx">Cerrar</button><h2 id="crt">Créditos</h2><p>Todo el material histórico de este museo —imágenes e información— fue buscado y reunido por Nahuel Mendoza.</p><p class="firma" style="margin-top:1.4rem">Nahuel Mendoza</p><p style="font-size:.8rem;margin-top:1.4rem">Tipografías: Cardo (David J. Perry), Source Serif 4 y Source Sans 3 (Adobe) y Atkinson Hyperlegible (Braille Institute), todas con licencia SIL Open Font License. Animación: GSAP (GreenSock, licencia estándar de GSAP).</p><p style="font-size:.8rem">Los derechos de las fotografías y de los documentos corresponden a sus autores y a quienes los conservan.</p></dialog>
+<dialog id="sil" aria-label="Sala del silencio"><div class="fa" aria-hidden="true"></div><div class="hz" aria-hidden="true"></div><div id="sf"></div><button class="btn" id="sx">Salir</button></dialog>
+<footer class="pie"><p><button class="btn" id="cb">Créditos</button> <button class="btn" id="bav">Borrar mi avance</button></p><p class="cie">Gracias por recorrer Capitán Sarmiento. Si tenés una foto o un recuerdo del pueblo, compartilo con quien cuida este archivo: la memoria se completa entre todos.</p><p class="firma">Hecho por Nahuel Mendoza</p>Funciona sin conexión · Sin cuentas, cookies ni analítica · Fotografías y documentos del archivo de memoria local.<br><a href="guia-escolar.html">Guía para escuelas (imprimible)</a> · <a href="archivo.html">Archivo completo, línea de tiempo y accesibilidad</a></footer>
+<button class="btn" id="tb" hidden>Detener recorrido</button>
+<button class="btn sin" id="snd" aria-pressed="false" hidden>Sonido: no</button>
+<dialog id="dg" aria-labelledby="dt"><button class="btn" id="dc">Cerrar</button><div class="cmp"><img id="da" alt=""><img class="ah" id="dh" alt=""></div><input id="rg" type="range" min="0" max="100" value="0" aria-label="Deslizar entre la foto antigua y la actual" hidden><label class="zl">Acercar <input id="zm" type="range" min="1" max="3" step="0.1" value="1"></label><h3 id="dt"></h3><p id="dd"></p><p id="dp" class="dp" aria-live="polite"></p></dialog>
+<script src="js/vendor/gsap.min.js"></script><script src="js/datos.js"></script><script src="js/fotosdata.js"></script><script src="js/testimonios.js"></script><script src="js/museo.js"></script>
+</body></html>

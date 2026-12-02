@@ -10,9 +10,14 @@ ok('una pestaña por año, un solo año elegido y su panel',est.tabs===anios.len
 // elegir un año con clic y comprobar que aparece TODO lo de ese año
 const probar=async(anio)=>{await p.click('#anio-'+anio);await esperar(120);return p.evaluate(a=>({h2:document.querySelector('#panel-anio h2').textContent,hechos:document.querySelectorAll('#panel-anio .hecho-anio').length,url:location.hash,sel:document.querySelector('.anio-tab[aria-selected=true]').dataset.anio,etiq:document.getElementById('panel-anio').getAttribute('aria-labelledby')}),anio)};
 for(const a of [1882,1884,1898,1997]){if(!datos[a])continue;const r=await probar(a);ok(`al elegir ${a} aparecen sus ${datos[a]} hecho(s)`,r.hechos===datos[a]&&r.h2===String(a)&&r.sel===String(a)&&r.etiq==='anio-'+a,`panel ${r.hechos} · dirección ${r.url}`)}
-// el año elegido queda centrado en la línea
+// el año elegido queda centrado cuando la pista necesita desplazarse
+await esperar(900);
 const c=await p.evaluate(()=>{const pi=document.getElementById('pista').getBoundingClientRect(),t=document.querySelector('.anio-tab[aria-selected=true]').getBoundingClientRect();return Math.abs((t.left+t.width/2)-(pi.left+pi.width/2))});
 ok('el año elegido queda en el centro de la línea',c<30,Math.round(c)+' px de diferencia');
+const trenAlineado=await p.evaluate(()=>{const t=document.querySelector('.anio-tab[aria-selected=true]').getBoundingClientRect(),r=document.getElementById('tren-en-via').getBoundingClientRect();return Math.abs((t.left+t.width/2)-(r.left+r.width/2))});
+ok('la locomotora queda alineada con la estación seleccionada',trenAlineado<2,Math.round(trenAlineado)+' px de diferencia');
+await p.click('#anio-1882');await esperar(900);const desplazamientoAntes=await p.evaluate(()=>document.getElementById('pista').scrollLeft);await p.click('#anio-1884');await esperar(100);const desplazamientoDespues=await p.evaluate(()=>document.getElementById('pista').scrollLeft);
+ok('los años cercanos permiten ver avanzar el tren sin recentrar la pista',Math.abs(desplazamientoDespues-desplazamientoAntes)<2,`${Math.round(desplazamientoAntes)} → ${Math.round(desplazamientoDespues)} px`);
 // teclado
 await p.focus('.anio-tab[aria-selected=true]');await p.keyboard.press('ArrowRight');await esperar(100);
 const k1=await p.evaluate(()=>({sel:document.querySelector('.anio-tab[aria-selected=true]').dataset.anio,foco:document.activeElement.dataset.anio}));

@@ -5,7 +5,7 @@ Estas pruebas abren el sitio en un Chromium real (sin pantalla) y miden lo que u
 ## Cómo correrlas
 
 1. Instalá las dependencias una sola vez, dentro de esta carpeta: `npm install`.
-2. En la carpeta del sitio (la que tiene `index.html`), levantá un servidor: `python3 -m http.server 8123`.
+2. En la carpeta del sitio (la que tiene `archivo.html`), levantá un servidor: `python3 -m http.server 8123`.
 3. En otra terminal, desde esta carpeta, corré la prueba que quieras: `node reflujo.mjs`.
 
 Cada prueba imprime ✓ o ✗ y termina con un resumen.
@@ -28,7 +28,11 @@ Cada prueba imprime ✓ o ✗ y termina con un resumen.
 | `movimiento.mjs` | Sin animaciones; con «menos movimiento» del sistema la página no se desplaza sola al leer. |
 | `colores-forzados.mjs` | El modo de colores forzados de Windows: botones con borde propio, sin desborde, visor y divisor distinguibles. |
 | `peso-y-conexion.mjs` | Peso de cada página en un celular (sin caché) y tiempo en conexión lenta. |
+| `etapa-30-experiencia-visita.mjs` | Estructura de la portada, vínculos de comparaciones, integridad de datos, paleta original y ausencia de seguimiento. |
+| `etapa-32-museo-libro.mjs` | Portada, 17 dobles páginas, texto íntegro, folios, índice, enlaces a cronología, giro 3D en escritorio, transición móvil, teclado, gesto táctil, accesibilidad y preservación del catálogo. |
 
 ## Qué NO cubren
 
 No reemplazan probar con lectores de pantalla (NVDA, JAWS, VoiceOver, TalkBack), con control por voz, con lupa del sistema ni con personas con discapacidad. Solo corren en Chromium: faltan Safari y Firefox.
+
+| `etapa-17-memoria-cultural.mjs` | Comprueba que la portada actual no recupere el paisaje ornamental anterior y conserva las verificaciones de identidad y accesibilidad. |

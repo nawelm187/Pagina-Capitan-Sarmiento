@@ -1,0 +1,22 @@
+MEMORIA DE CAPITÁN SARMIENTO
+PRESENTACIÓN SIN CONEXIÓN
+
+ANTES DE LA PRESENTACIÓN
+1. Descomprimir la carpeta completa en la computadora o en un pendrive.
+2. No ejecutar el sitio dentro de la vista previa del archivo ZIP.
+3. En Windows: doble clic en ABRIR-MUSEO.bat.
+   En macOS: abrir ABRIR-MUSEO.command (si no está incluido, abrir index.html).
+   En Linux: ejecutar ABRIR-MUSEO.sh.
+4. En el navegador, presionar F11 para pantalla completa.
+
+NO NECESITA INTERNET
+Fotografías, documentos, fuentes, estilos y código están incluidos localmente.
+La página bloquea las conexiones de red. No utiliza mapas en línea, vídeos embebidos,
+CDN, fuentes remotas, micrófono, cuentas, cookies ni analítica.
+
+La búsqueda se hace escribiendo en el archivo. La lectura en voz alta solo funciona
+si el equipo ya tiene una voz española instalada localmente. Si no, el relato sigue
+disponible en texto y puede utilizarse un lector de pantalla local.
+
+IMPORTANTE
+No separar ni mover los directorios css, js, img o fonts. No copiar únicamente index.html.

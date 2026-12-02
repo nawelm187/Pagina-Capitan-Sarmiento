@@ -23,7 +23,7 @@ const FOTOS = [
     ancho: 1600,  // medidas de la imagen en píxeles
     alto: 1026,
     titulo: "Centro de la ciudad (1925–1935)",
-    descripcion: "La fotografía ofrece una vista elevada del centro de Capitán Sarmiento y permite apreciar la disposición de la calle y sus comercios. A ambos lados se alinean edificios bajos y arbolado joven; sobre la calzada circula un carro tirado por caballos y, más adelante, se distingue un automóvil. Los letreros de los negocios muestran la actividad comercial de la zona en aquellos años. La imagen no permite identificar con certeza todos los locales ni fijar una fecha más precisa que el período indicado.",  // descripción corta
+    descripcion: "Vista del centro urbano desde un punto elevado. Se observa una calle arbolada, con comercios a ambos lados, un carro tirado por caballo y algunos vehículos de época. Los carteles de los locales forman parte de la escena, aunque no todos permiten una lectura completa.",  // descripción corta
     epoca: "1925–1935",  // época aproximada, estimada por lo que se ve (vehículos, ropa, estilo); null si no se sabe
     textoAlternativo: "Vista elevada del centro de la ciudad: calle arbolada, comercios a ambos lados, un carro tirado por caballo y vehículos de época.",  // descripción breve para lectores de pantalla
     coleccion: "Calles y plazas",  // agrupa las fotos en la página Colecciones
@@ -38,7 +38,7 @@ const FOTOS = [
     ancho: 1600,  // medidas de la imagen en píxeles
     alto: 937,
     titulo: "Estación de tren (1910–1940)",
-    descripcion: "La imagen registra el entorno de la estación ferroviaria de Capitán Sarmiento: un amplio espacio abierto, una hilera de postes blancos en primer plano, árboles que acompañan el predio y construcciones vinculadas al conjunto ferroviario. En el margen derecho aparece parcialmente una estructura o vehículo que no puede identificarse con seguridad. La fotografía permite documentar el paisaje de la estación, pero no muestra de manera reconocible una locomotora a vapor ni aporta por sí sola una fecha exacta.",  // descripción corta
+    descripcion: "Vista del predio de la estación ferroviaria, con construcciones entre árboles y una línea de postes blancos que delimita el terreno. En el extremo derecho se distingue parte de un vehículo ferroviario. En esta fotografía no se aprecia una locomotora a vapor, por lo que no corresponde describir una.",  // descripción corta
     epoca: "1910–1940",  // época aproximada, estimada por lo que se ve (vehículos, ropa, estilo); null si no se sabe
     textoAlternativo: "Vista del predio de la estación de tren, con edificios entre árboles, postes blancos en primer plano y parte de un vehículo ferroviario hacia la derecha.",  // descripción breve para lectores de pantalla
     coleccion: "Ferrocarril",  // agrupa las fotos en la página Colecciones
@@ -53,7 +53,7 @@ const FOTOS = [
     ancho: 1280,  // medidas de la imagen en píxeles
     alto: 737,
     titulo: "Centro de la ciudad (1910–1930)",
-    descripcion: "Vista de una calle céntrica todavía de tierra, con una hilera de árboles que acompaña el recorrido y construcciones comerciales sobre uno de sus laterales. En la fachada de la izquierda se alcanza a leer el nombre «El Fuego», referencia que permite relacionar la escena con el antiguo comercio mencionado en la identificación de la fotografía. En el centro varias personas se encuentran reunidas junto a la calle. La imagen conserva detalles del paisaje urbano y de la actividad cotidiana del pueblo entre 1910 y 1930.",  // descripción corta
+    descripcion: "Escena del centro urbano en una calle de tierra. A un lado se ven construcciones comerciales y una arboleda; varias personas están reunidas junto a los árboles, en un espacio todavía sin pavimentar. La identificación de la imagen la sitúa frente al antiguo comercio «El Fuego».",  // descripción corta
     epoca: "1910–1930",  // época aproximada, estimada por lo que se ve (vehículos, ropa, estilo); null si no se sabe
     textoAlternativo: "Calle de tierra del centro de la ciudad, con comercios, árboles y un grupo de personas reunidas junto a ellos.",  // descripción breve para lectores de pantalla
     coleccion: "Calles y plazas",  // agrupa las fotos en la página Colecciones
@@ -72,7 +72,7 @@ const FOTOS = [
     ancho: 1600,  // medidas de la imagen en píxeles
     alto: 1125,
     titulo: "Acto público en lo que hoy es conocido como Zapatería Bilbao",
-    descripcion: "La fotografía muestra una concentración de público frente a un edificio de esquina. La multitud ocupa la calle y parte de la vereda; en la azotea también se observan varias personas, junto a elementos de ornamentación y banderas colocados para la ocasión. La ubicación ha sido identificada en el archivo como el sitio donde hoy se encuentra la Zapatería Bilbao. Aunque la escena evidencia un acto público, la imagen no permite determinar por sí sola cuál fue el motivo de la convocatoria ni quiénes participaron.",  // descripción corta
+    descripcion: "Un grupo numeroso de personas se reúne frente a un edificio de esquina durante un acto público. Se observan banderas y adornos entre la multitud, y varias personas sobre la azotea. La ubicación está identificada como el lugar que hoy se conoce por la Zapatería Bilbao; la fotografía, por sí sola, no permite precisar qué acto se realizó.",  // descripción corta
     epoca: "Década de 1960",  // época aproximada, estimada por lo que se ve (vehículos, ropa, estilo); null si no se sabe
     textoAlternativo: "Multitud reunida frente a un edificio de esquina durante un acto público, con banderas y varias personas sobre la azotea. Lugar identificado como la actual Zapatería Bilbao.",  // descripción breve para lectores de pantalla
     coleccion: "Edificios y esquinas",  // agrupa las fotos en la página Colecciones
@@ -91,7 +91,7 @@ const FOTOS = [
     ancho: 1204,  // medidas de la imagen en píxeles
     alto: 1600,
     titulo: "Banco de la Nación Argentina",
-    descripcion: "La imagen retrata la antigua sede local del Banco de la Nación Argentina. Se distingue un edificio de esquina de dos plantas, con acceso principal resuelto en la ochava, puerta central, ventanas altas y una fachada revestida con molduras y detalles ornamentales. La investigación sobre el patrimonio arquitectónico del noroeste bonaerense registra una sucursal del Banco Nación en Capitán Sarmiento en 1926 y señala que este tipo de sucursales solía ocupar terrenos de esquina con entrada por la ochava. La fecha de la fotografía se mantiene como aproximada; no debe confundirse con la fecha de apertura de la sucursal.",  // descripción corta
+    descripcion: "Edificio de esquina de dos plantas con ingreso por la ochava y la inscripción «Banco de la Nación Argentina» sobre la puerta.",  // descripción corta
     epoca: "Entre 1920 y 1950",  // época aproximada, estimada por lo que se ve (vehículos, ropa, estilo); null si no se sabe
     textoAlternativo: "Edificio de esquina de dos plantas con ingreso en la ochava y la inscripción «Banco de la Nación Argentina» en el frontón de la puerta.",  // descripción breve para lectores de pantalla
     coleccion: "Edificios y esquinas",  // agrupa las fotos en la página Colecciones
@@ -110,7 +110,7 @@ const FOTOS = [
     ancho: 720,  // medidas de la imagen en píxeles
     alto: 429,
     titulo: "Plaza San Martín (1930)",
-    descripcion: "La fotografía muestra el espacio que se identifica como Plaza San Martín hacia 1930, cuando buena parte del terreno todavía se veía abierto y sin el tratamiento paisajístico actual. Al fondo se levanta la iglesia San Carlos, que domina el perfil de la escena. En primer plano se observan un automóvil de época, un carro tirado por caballos y varias personas distribuidas por el predio. La imagen permite comparar la escala y el aspecto que tenía entonces este sector central de la localidad.",  // descripción corta
+    descripcion: "Vista de la Plaza San Martín en torno a 1930, con un amplio espacio abierto y la iglesia al fondo. En primer plano aparecen un automóvil, un carro tirado por caballo y varias personas; también se distinguen senderos y sectores de terreno sin pavimentar.",  // descripción corta
     epoca: "1930",  // época aproximada, estimada por lo que se ve (vehículos, ropa, estilo); null si no se sabe
     textoAlternativo: "Vista de la Plaza San Martín hacia 1930, con la iglesia al fondo, un automóvil, un carro tirado por caballo y personas en el espacio abierto.",  // descripción breve para lectores de pantalla
     coleccion: "Edificios y esquinas",  // agrupa las fotos en la página Colecciones
@@ -129,7 +129,7 @@ const FOTOS = [
     ancho: 267,  // medidas de la imagen en píxeles
     alto: 188,
     titulo: "Centro de la ciudad con la iglesia San Carlos (1998)",
-    descripcion: "Vista del centro de Capitán Sarmiento fechada en 1998. La torre de la iglesia San Carlos se destaca sobre el perfil de edificios bajos y locales comerciales que acompañan la avenida. En primer plano, una persona circula en bicicleta; también se observan el arbolado del boulevard, luminarias y el movimiento habitual de la calle. La fotografía ofrece un registro del paisaje urbano de fines del siglo XX y permite reconocer la relación entre la iglesia y el centro comercial de la ciudad.",  // descripción corta
+    descripcion: "Vista del centro de Capitán Sarmiento en 1998. La iglesia San Carlos se destaca por su torre, junto a la calle y los comercios del entorno. En primer plano se observa a una persona circulando en bicicleta. La fecha reemplaza el intervalo anterior de 1950 a 1970.",  // descripción corta
     epoca: "1998",  // época aproximada, estimada por lo que se ve (vehículos, ropa, estilo); null si no se sabe
     textoAlternativo: "Centro de Capitán Sarmiento en 1998, con la torre de la iglesia San Carlos, comercios y una persona circulando en bicicleta.",  // descripción breve para lectores de pantalla
     coleccion: "Edificios y esquinas",  // agrupa las fotos en la página Colecciones
@@ -148,9 +148,9 @@ const FOTOS = [
     ancho: 280,  // medidas de la imagen en píxeles
     alto: 179,
     titulo: "Primera junta en Capitán Sarmiento para separarse de Arrecifes y ser un partido independiente",
-    descripcion: "La fotografía muestra a un grupo de personas reunidas alrededor de una mesa en una sala con bibliotecas y libros. De acuerdo con la identificación histórica aportada para esta colección, la escena corresponde a una primera junta de vecinos vinculada con las gestiones para lograr la autonomía de Capitán Sarmiento respecto de Arrecifes. Ese proceso tuvo varios antecedentes y culminó con la creación del partido por la Ley provincial 6485, el 29 de junio de 1961. No se han podido confirmar la fecha exacta de esta reunión ni los nombres de quienes aparecen en la imagen.",  // descripción corta
+    descripcion: "Varias personas aparecen reunidas alrededor de una mesa larga, en una sala con bibliotecas y libros.",  // descripción corta
     epoca: "Fecha no confirmada",  // época sin documentación suficiente
-    textoAlternativo: "Personas reunidas alrededor de una mesa larga en una sala con bibliotecas. La fotografía está identificada como la primera junta de Capitán Sarmiento para impulsar su separación de Arrecifes y su constitución como partido independiente.",  // descripción breve para lectores de pantalla
+    textoAlternativo: "Personas reunidas alrededor de una mesa larga en una sala con bibliotecas y libros.",  // descripción breve para lectores de pantalla
     coleccion: "Otras imágenes",  // agrupa las fotos en la página Colecciones
     destacada: false,  // true = aparece en el inicio
     actual: null,  // null = sin foto actual (ver README para agregarla)
@@ -163,7 +163,7 @@ const FOTOS = [
     ancho: 280,  // medidas de la imagen en píxeles
     alto: 157,
     titulo: "Supuesta primera casa/rancho de Capitán Sarmiento (1890–1930)",
-    descripcion: "La imagen presenta una vivienda rural de aspecto sencillo, con techo de paja y paredes de construcción rústica. Frente al rancho se encuentran caballos, un carro y otros animales; una persona aparece junto a ellos. La escena permite observar formas de vivienda y de trabajo propias del ámbito rural de la región en el período estimado. Su identificación como la primera casa o rancho de Capitán Sarmiento es tradicional o presunta: hasta contar con documentación que lo confirme, no corresponde presentarla como un hecho comprobado.",  // descripción corta
+    descripcion: "Fotografía de un rancho de techo de paja en un entorno rural. Delante de la construcción se ven caballos, un carro y aves; también aparece una persona junto a los animales.",  // descripción corta
     epoca: "1890–1930",  // época aproximada, estimada por lo que se ve (vehículos, ropa, estilo); null si no se sabe
     textoAlternativo: "Rancho de techo de paja en un entorno rural, con caballos, un carro, una persona y aves en primer plano. Su identificación como primera casa o rancho de Capitán Sarmiento es presunta.",  // descripción breve para lectores de pantalla
     coleccion: "Otras imágenes",  // agrupa las fotos en la página Colecciones
@@ -229,119 +229,103 @@ const DOCUMENTOS = [
 ];
 
 // ---------- HITOS DE LA LÍNEA DE TIEMPO (hechos sin imagen) ----------
-// Cada hecho lleva su fuente en un comentario; no se muestra en el sitio.
+// Acontecimientos presentados mediante título y descripción.
 const HITOS = [
   {
     anio: 1586,  // año, para ordenar
     fecha: "1586",
     titulo: "Ortiz de Zárate cruza el río de los Arrecifes",
     descripcion: "El capitán Diego Ortiz de Zárate cruza el río en busca de un camino al Perú. Según la tradición, allí dijo «ved arrecifes aquí», origen del nombre del pago.",
-    // Fuente: capitansarmiento.wordpress.com, «Nuestro nombre»
   },
   {
     anio: 1730,  // año, para ordenar
     fecha: "1730",
     titulo: "Se erige el curato de Arrecifes",
     descripcion: "La zona queda organizada como curato, una división religiosa.",
-    // Fuente: capitansarmiento.wordpress.com, «Nuestro nombre»
   },
   {
     anio: 1739,  // año, para ordenar
     fecha: "1739",
     titulo: "Primer fortín de Arrecifes",
     descripcion: "Se levanta para proteger a la población de los malones. Algunos historiadores sitúan su fundación en 1737.",
-    // Fuente: capitansarmiento.wordpress.com, «Nuestro nombre»
   },
   {
     anio: 1775,  // año, para ordenar
     fecha: "1775",
     titulo: "La campaña de Buenos Aires se divide en cinco partidos",
     descripcion: "Entre ellos, Arrecifes, que llegaba hasta el arroyo del Medio y las costas del Paraná.",
-    // Fuente: capitansarmiento.wordpress.com, «Nuestro nombre»
   },
   {
     anio: 1780,  // año, para ordenar
     fecha: "Septiembre de 1780",
     titulo: "La capilla de Arrecifes pasa a ser parroquia",
     descripcion: "Se eleva a parroquia del curato de San José de Arrecifes, creado ese mismo año.",
-    // Fuente: capitansarmiento.wordpress.com, «Nuestro nombre»
   },
   {
     anio: 1784,  // año, para ordenar
     fecha: "1784",
     titulo: "Se crea el Partido de Arrecifes",
     descripcion: "Queda constituido cuando el Cabildo de Buenos Aires resuelve elegir un alcalde de hermandad para el pago. Las tierras donde después nacería Capitán Sarmiento quedaron dentro de él.",
-    // Fuente: capitansarmiento.wordpress.com (cronología); El Teclado, 29/06/2023
   },
   {
     anio: 1790,  // año, para ordenar
     fecha: "1790",
     titulo: "Dos grandes estancias en la zona",
     descripcion: "Los padres betlemitas y la familia Saavedra poseían casi todo lo que hoy es el partido de Capitán Sarmiento. Los betlemitas fueron dueños de su estancia hasta 1822.",
-    // Fuente: capitansarmiento.wordpress.com, «1790-1822 Los Betlemitas»
   },
   {
     anio: 1810,  // año, para ordenar
     fecha: "Hacia 1810",
     titulo: "La zona, dentro del corredor seguro de la Primera Junta",
     descripcion: "Hacia la Revolución de Mayo, el territorio forma parte de la estrecha franja de tránsito seguro hacia el litoral y el Alto Perú que controlaba Buenos Aires. Por el vado del río Arrecifes pasaron los ejércitos de la Independencia.",
-    // Fuente: capitansarmiento.wordpress.com, «Situación antes de la Fundación»
   },
   {
     anio: 1822,  // año, para ordenar
     fecha: "21 de diciembre de 1822",
     titulo: "Se suprime la orden betlemita",
     descripcion: "La ley de reforma del clero de Buenos Aires suprime las casas de los betlemitas y pasa sus propiedades al Estado.",
-    // Fuente: capitansarmiento.wordpress.com, «1790-1822 Los Betlemitas»
   },
   {
     anio: 1828,  // año, para ordenar
     fecha: "22 de abril de 1828",
     titulo: "Cesión de derechos sobre las tierras",
     descripcion: "Juan Fernández de Molina y Félix Urioste reciben por cesión el derecho de enfiteusis sobre las antiguas tierras betlemitas.",
-    // Fuente: capitansarmiento.wordpress.com, «1790-1822 Los Betlemitas»
   },
   {
     anio: 1839,  // año, para ordenar
     fecha: "12 de noviembre de 1839",
     titulo: "Compra de las tierras al gobierno",
     descripcion: "Una sociedad familiar de Juan Fernández de Molina compra esas tierras al gobierno de la Provincia de Buenos Aires.",
-    // Fuente: capitansarmiento.wordpress.com, «1790-1822 Los Betlemitas»
   },
   {
     anio: 1866,  // año, para ordenar
     fecha: "22 de septiembre de 1866",
     titulo: "Muere Dominguito Sarmiento",
     descripcion: "El capitán Domingo Fidel Sarmiento, hijo adoptivo de Domingo Faustino Sarmiento, cae herido de muerte en la batalla de Curupaytí. Su nombre recibirían después la estación y el pueblo.",
-    // Fuente: El Teclado, 29/06/2023; fundamentos HCD Provincia de Buenos Aires
   },
   {
     anio: 1868,  // año, para ordenar
     fecha: "1868",
     titulo: "Se inaugura la Capilla San Patricio",
     descripcion: "Conocida como Capilla McGuire, se levantó en terrenos que donó Thomas McGuire. Se amplió diez años después.",
-    // Fuente: capitansarmiento.wordpress.com, «Inmigración Irlandesa»
   },
   {
     anio: 1869,  // año, para ordenar
     fecha: "1869",
     titulo: "Primer registro de población",
     descripcion: "El primer registro de población del actual partido cuenta 550 habitantes.",
-    // Fuente: Estudio UNLP «Capitán Sarmiento: reflexiones y datos para una estrategia de desarrollo» (sedici.unlp.edu.ar)
   },
   {
     anio: 1877,  // año, para ordenar
     fecha: "12 de septiembre de 1877",
     titulo: "Ramona Molina de Urioste dona sus campos",
     descripcion: "Reparte en vida sus tierras entre sus hijos y nietas. Dentro de ellas quedaría luego la ciudad.",
-    // Fuente: capitansarmiento.wordpress.com, «1864-1884 Ramona Molina y la ciudad»
   },
   {
     anio: 1880,  // año, para ordenar
     fecha: "1880",
     titulo: "Primeros rieles",
     descripcion: "Comienzan a colocarse los primeros rieles de la línea del Ferrocarril del Oeste que pasaría por la zona.",
-    // Fuente: El Teclado, 29/06/2023 (texto del municipio)
   },
   {
     anio: 1882,  // año, para ordenar
@@ -349,35 +333,30 @@ const HITOS = [
     titulo: "Se habilita la estación Capitán Sarmiento",
     descripcion: "La estación pertenecía al Ferrocarril del Oeste, en la línea que unía San Antonio de Areco con Pergamino. Su nombre sería adoptado por el pueblo.",
     relacionadas: ["estacion-ferroviaria"],  // fotos del archivo relacionadas por el tema (ids de FOTOS)
-    // Fuente: El Teclado; capitansarmiento.wordpress.com; fundamentos HCD (año 1882)
   },
   {
     anio: 1882,  // año, para ordenar
     fecha: "1 de mayo de 1882",
     titulo: "Se termina el ramal Victoria–Pergamino",
     descripcion: "Queda finalizado el ramal al que pertenece la estación.",
-    // Fuente: El Teclado, 29/06/2023
   },
   {
     anio: 1884,  // año, para ordenar
     fecha: "11 de junio de 1884",
     titulo: "Se funda el pueblo",
     descripcion: "Un grupo de vecinos y comerciantes reunidos alrededor de la estación funda el pueblo de Capitán Sarmiento, por iniciativa de Gerardo Gómez, que tenía un comercio junto a la estación.",
-    // Fuente: Fundamentos HCD; La Nación (2005); Wikipedia; estudio UNLP
   },
   {
     anio: 1887,  // año, para ordenar
     fecha: "1887",
     titulo: "Plano del pueblo",
     descripcion: "Se levanta el plano del Pueblo de Capitán Sarmiento, con una superficie de 168 hectáreas. Marca la estación y el colegio.",
-    // Fuente: capitansarmiento.wordpress.com, «1864-1884 Ramona Molina y la ciudad»
   },
   {
     anio: 1888,  // año, para ordenar
     fecha: "22 de junio de 1888",
     titulo: "Primer loteo de terrenos",
     descripcion: "Se rematan manzanas y quintas de la sucesión de Félix Urioste.",
-    // Fuente: Estudio UNLP (sedici); blog Primeros pobladores de Capitán Sarmiento
   },
   {
     anio: 1891,  // año, para ordenar
@@ -385,133 +364,114 @@ const HITOS = [
     titulo: "Se inaugura el templo parroquial",
     descripcion: "La iglesia en honor a San Carlos Borromeo se levantó con donaciones de vecinos italianos, irlandeses, españoles y franceses entre 1889 y 1891.",
     relacionadas: ["iglesia-frente-a-un-descampado", "iglesia-de-torre-con-ciclista"],  // fotos del archivo relacionadas por el tema (ids de FOTOS)
-    // Fuente: El Teclado, 29/06/2023
   },
   {
     anio: 1888,  // año, para ordenar
     fecha: "1888",
     titulo: "Se coloca la piedra fundamental del Monasterio de San Pablo",
     descripcion: "El Retiro San Pablo de los Padres Pasionistas, a 15 km de la ciudad, fue obra de la colectividad irlandesa de la zona.",
-    // Fuente: capitansarmiento.wordpress.com, «Inmigración Irlandesa»
   },
   {
     anio: 1892,  // año, para ordenar
     fecha: "1892",
     titulo: "Muere Gerardo Gómez",
     descripcion: "Reconocido oficialmente como fundador del pueblo, había sido dueño de al menos 40 terrenos cerca de la estación.",
-    // Fuente: Blog Primeros pobladores de Capitán Sarmiento (23/04/2015)
   },
   {
     anio: 1898,  // año, para ordenar
     fecha: "1898",
     titulo: "Mensura del pueblo",
     descripcion: "Para medir el pueblo se usan como referencia dos casas de ladrillo y la cruz de la torre de la iglesia nueva.",
-    // Fuente: capitansarmiento.wordpress.com; blog Primeros pobladores (19/03/2015)
   },
   {
     anio: 1896,  // año, para ordenar
     fecha: "25 de mayo de 1896",
     titulo: "Se inicia el Libro de Bautismos de la iglesia",
     descripcion: "Queda a cargo del cura Jesús Lorenzo Alfonsín.",
-    // Fuente: capitansarmiento.wordpress.com, «Inmigración Irlandesa» (cita el blog Primeros pobladores)
   },
   {
     anio: 1900,  // año, para ordenar
     fecha: "7 de enero de 1900",
     titulo: "Empieza a funcionar el colegio del Retiro San Pablo",
     descripcion: "Funciona en el local de la antigua capilla. Desde 1905 recibe alumnos internos.",
-    // Fuente: capitansarmiento.wordpress.com, «Inmigración Irlandesa»
   },
   {
     anio: 1901,  // año, para ordenar
     fecha: "1901",
     titulo: "El Partido de Arrecifes pasa a llamarse Bartolomé Mitre",
     descripcion: "Capitán Sarmiento pertenecía entonces a ese partido.",
-    // Fuente: El Teclado; capitansarmiento.wordpress.com (cronología)
   },
   {
     anio: 1920,  // año, para ordenar
     fecha: "1920",
     titulo: "La estación Saavedra pasa a llamarse La Luisa",
     descripcion: "La estación, primero llamada Saavedra y desde 1919 Arroyo de Luna, pasa a llamarse La Luisa, en honor de María Luisa Saavedra.",
-    // Fuente: capitansarmiento.wordpress.com, «Asentamiento La Luisa»; La Nación (2005) para el origen del nombre
   },
   {
     anio: 1931,  // año, para ordenar
     fecha: "1931",
     titulo: "Se incorpora El Trébol Polo Club",
     descripcion: "Su primer presidente fue Juan T. Duggan.",
-    // Fuente: Wikipedia, «Capitán Sarmiento (ciudad)»
   },
   {
     anio: 1932,  // año, para ordenar
     fecha: "19 de marzo de 1932",
     titulo: "Nota de «Caras y Caretas» sobre el pueblo",
     descripcion: "La revista, en su edición n.º 1.746, publica «Un pueblo extraño: Capitán Sarmiento», firmada por Juan José de Soiza Reilly, que lo describe como dividido por las vías del tren.",
-    // Fuente: Captura de un blog aportada al proyecto (no se consultó el ejemplar original)
   },
   {
     anio: 1939,  // año, para ordenar
     fecha: "1939",
     titulo: "Se aclara que el pueblo se sigue llamando Arrecifes",
     descripcion: "Desde 1901 el nombre Bartolomé Mitre se había aplicado también al pueblo cabecera. El partido siguió llamándose así hasta 1997.",
-    // Fuente: capitansarmiento.wordpress.com, «Nuestro nombre» y «Datos Geográficos»
   },
   {
     anio: 1943,  // año, para ordenar
     fecha: "1943",
     titulo: "Se construye el cementerio del Monasterio",
     descripcion: "Se trasladan allí los restos que descansaban en otros sitios.",
-    // Fuente: capitansarmiento.wordpress.com, «Inmigración Irlandesa»
   },
   {
     anio: 1948,  // año, para ordenar
     fecha: "1948",
     titulo: "Proyecto de autonomía del diputado Antonio Montes",
     descripcion: "El diputado provincial Antonio Montes presenta un proyecto para crear el partido, uno de los intentos que no prosperaron antes de 1961.",
-    // Fuente: Wikipedia, «Partido de Capitán Sarmiento»; El Teclado (varios intentos legislativos sin éxito)
   },
   {
     anio: 1961,  // año, para ordenar
     fecha: "29 de junio de 1961",
     titulo: "Se crea el Partido de Capitán Sarmiento",
     descripcion: "La ley provincial 6485 lo crea como distrito número 121, con 525 km² del partido de Bartolomé Mitre, declara ciudad a Capitán Sarmiento y la nombra cabecera.",
-    // Fuente: La Nación (2005); fundamentos HCD; El Teclado; Buenos Aires Inteligente. Otras fuentes dan fechas distintas; se usa la que repiten tres de ellas.
   },
   {
     anio: 1992,  // año, para ordenar
     fecha: "1992",
     titulo: "Dejan de circular los trenes de pasajeros",
     descripcion: "La estación queda sin servicio de pasajeros.",
-    // Fuente: Wikipedia (Estación Capitán Sarmiento); blog Estaciones del ramal Victoria-Pergamino
   },
   {
     anio: 1997,  // año, para ordenar
     fecha: "1997",
     titulo: "El Partido de Bartolomé Mitre vuelve a llamarse Arrecifes",
     descripcion: "Recupera su nombre original.",
-    // Fuente: capitansarmiento.wordpress.com, «Datos Geográficos»
   },
   {
     anio: 1997,  // año, para ordenar
     fecha: "12 de agosto de 1997",
     titulo: "Nace la Bandera Bonaerense",
     descripcion: "La ley provincial 11.997 crea la bandera de la Provincia de Buenos Aires, con el diseño de cinco jóvenes de Capitán Sarmiento ganadores de un concurso escolar.",
-    // Fuente: gba.gob.ar (25.º aniversario); La Nación (12/08/2022); fundamentos HCD
   },
   {
     anio: 1997,  // año, para ordenar
     fecha: "12 de septiembre de 1997",
     titulo: "Cuna de la Bandera Bonaerense",
     descripcion: "El decreto 2.979/97 designa a Capitán Sarmiento como cuna de la bandera de la Provincia.",
-    // Fuente: normas.gba.gob.ar, Decreto 2.979/97
   },
   {
     anio: 2011,  // año, para ordenar
     fecha: "2011",
     titulo: "Monumento a la Bandera Bonaerense",
     descripcion: "La ley provincial 14.290 aprueba su erección en la ciudad.",
-    // Fuente: Fundamentos HCD (Ley 14290/11)
   },
 ];
 
@@ -527,7 +487,7 @@ const RESUMEN = [
 
 // ---------- HISTORIA (página «Historia») ----------
 // Cada apartado tiene un título, los párrafos completos y una versión de «lectura fácil»
-// (frases cortas, una idea por frase). Es un resumen con palabras propias de lo publicado por las fuentes citadas en «Acerca».
+// (frases cortas, una idea por frase).
 const HISTORIA = [
   {
     titulo: "El territorio",
